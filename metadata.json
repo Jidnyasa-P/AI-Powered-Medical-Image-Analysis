@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Medical Image Analysis System",
+  "description": "An industry-oriented medical imaging project that uses AI to detect diseases like pneumonia from X-rays, featuring a simulated CNN analysis and performance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
