@@ -3,7 +3,7 @@
 ## 🏥 Project Overview
 This project is an industry-oriented AI system designed to analyze medical images (specifically Chest X-rays) to detect diseases like Pneumonia. It serves as a comprehensive "Proof of Work" for students looking to showcase their skills in Computer Vision, Deep Learning, and Health-Tech.
 
-Demo : https://ai.studio/apps/08edf67b-44a7-49d6-b743-ed0f60467486?fullscreenApplet=true
+Demo : [Link](https://ai.studio/apps/08edf67b-44a7-49d6-b743-ed0f60467486?fullscreenApplet=true)
 
 ### 🚀 Key Features
 - **Automated Diagnosis**: Detects Pneumonia from X-ray images with high confidence.
